@@ -2,9 +2,9 @@
 
 **A strictly constrained 32,768-vocabulary Byte-Level BPE tokenizer engineered for compact code generation, mathematical reasoning, and sub-billion parameter Small Language Models (SLMs).**
 
-[![Kaggle Models](https://www.kaggle.com/happylite)
-[![Hugging Face](https://huggingface.co/HappyLite1)
-[![X (Twitter)](https://x.com)
+[![Kaggle Models] (https://www.kaggle.com/happylite)
+[![Hugging Face] (https://huggingface.co/HappyLite1)
+[![X (Twitter)] (https://x.com)
 
 
 ---
