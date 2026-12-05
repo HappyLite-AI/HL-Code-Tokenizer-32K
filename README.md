@@ -2,10 +2,7 @@
 
 **A strictly constrained 32,768-vocabulary Byte-Level BPE tokenizer engineered for compact code generation, mathematical reasoning, and sub-billion parameter Small Language Models (SLMs).**
 
-[![Kaggle Models](https://www.kaggle.com/happylite)
-[![Hugging Face](https://huggingface.co/HappyLite1)
-[![X (Twitter)](https://x.com)
-
+[Hugging Face](https://huggingface.co/HappyLite1) • [Kaggle](https://www.kaggle.com/happylite) • [X (Twitter)](https://x.com/Happy__Lite)
 
 ---
 
@@ -134,4 +131,4 @@ If you utilize `HL-Code-Tokenizer-32K` in your research or model training pipeli
 
 **Author:** [Muhammadali Rasuljanov](https://x.com) (HappyLite AI)  
 **Companion Model:** HL-Code-400M  
-**Links:** [Hugging Face](https://huggingface.co) • [Kaggle](https://kaggle.com) • [X (Twitter)](https://x.com)
+**Links:** [Hugging Face](https://huggingface.co/HappyLite1) • [Kaggle](https://www.kaggle.com/happylite) • [X (Twitter)](https://x.com/Happy__Lite)
