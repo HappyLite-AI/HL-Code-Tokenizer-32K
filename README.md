@@ -4,8 +4,8 @@
 
   <p>
     <a href="https://www.kaggle.com/models/happylite/hl-code-tokenizer-32k"><img src="https://shields.io" alt="Kaggle"></a>
-    <a href="https://huggingface.co"><img src="https://shields.io🤗%20Hugging%20Face-HappyLite1-yellow?style=for-the-badge" alt="Hugging Face"></a>
-    <a href="https://x.com"><img src="https://shields.io" alt="X"></a>
+    <a href="https://huggingface.co/HappyLite1/HL-Code-Tokenizer-32K"><img src="https://shields.io🤗%20Hugging%20Face-HappyLite1-yellow?style=for-the-badge" alt="Hugging Face"></a>
+    <a href="https://x.com/Happy__Lite"><img src="https://shields.io" alt="X"></a>
     <img src="https://shields.io" alt="License">
   </p>
 </div>
