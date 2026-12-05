@@ -1,18 +1,15 @@
-<div align="center">
-  <h1>HL-Code-Tokenizer-32K</h1>
-  <p><strong>A Strictly Constrained 32,768-Vocabulary Byte-Level BPE Tokenizer for Compact Code Generation, Mathematical Reasoning, and Sub-Billion SLMs</strong></p>
+# HL-Code-Tokenizer-32K
 
-  <p>
-    <a href="https://www.kaggle.com/models/happylite/hl-code-tokenizer-32k"><img src="https://shields.io" alt="Kaggle"></a>
-    <a href="https://huggingface.co/HappyLite1/HL-Code-Tokenizer-32K"><img src="https://shields.io🤗%20Hugging%20Face-HappyLite1-yellow?style=for-the-badge" alt="Hugging Face"></a>
-    <a href="https://x.com/Happy__Lite"><img src="https://shields.io" alt="X"></a>
-    <img src="https://shields.io" alt="License">
-  </p>
-</div>
+**A strictly constrained 32,768-vocabulary Byte-Level BPE tokenizer engineered for compact code generation, mathematical reasoning, and sub-billion parameter Small Language Models (SLMs).**
+
+[![Kaggle Models](https://www.kaggle.com/happylite)
+[![Hugging Face](https://huggingface.co/HappyLite1)
+[![X (Twitter)](https://x.com)
+
 
 ---
 
-## 1. Model Overview
+## 1. Overview
 
 Scaling down Large Language Models to sub-billion parameter budgets (`<1B`) introduces a critical architectural bottleneck known as the **Embedding Parameter Trap**. Standard frontier tokenizers—such as Llama-3 (`128K`), Qwen-2.5 (`152K`), or GPT-4o (`200K`)—require compact models to allocate up to **25–40%** of their total parameter budget solely to input/output embedding matrices, leaving insufficient capacity for core Transformer attention and feed-forward layers.
 
@@ -62,7 +59,7 @@ assert tokenizer.decode(tokenizer.encode(text)) == text
 
 ---
 
-## 4. Frontier Tokenizer Benchmarks (`32K` vs. `128K–200K` Models)
+## 4. Frontier Tokenizer Benchmarks (`32K` vs. `128K–200K`)
 
 Evaluated against frontier industry tokenizers across complex Python algorithms, C++ pointer/memory logic, LaTeX mathematical reasoning traces, and Out-of-Vocabulary (OOV) multilingual immunity tests. Despite having a **4x to 6x smaller vocabulary**, `HL-Code-Tokenizer-32K` achieves competitive compression on code and math while intentionally avoiding vocabulary bloat from non-target scripts.
 
@@ -130,19 +127,11 @@ If you utilize `HL-Code-Tokenizer-32K` in your research or model training pipeli
   title        = {HL-Code-Tokenizer-32K: A Strict 32K Byte-Level BPE Tokenizer for Compact Code and Reasoning Models},
   year         = {2026},
   publisher    = {Kaggle Models / Hugging Face},
-  howpublished \(= {\url{https://www.kaggle.com/models/happylite/hl-code-tokenizer-32k}} \)}
+  howpublished \(= {\url{https://kaggle.com}} \)}
 ```
 
 ---
 
-<div align="center">
-  <p>
-    <strong>Author:</strong> <a href="https://x.com">Muhammadali Rasuljanov</a> (HappyLite AI) •
-    <strong>Companion Model:</strong> HL-Code-400M
-  </p>
-  <p>
-    <a href="https://huggingface.co">Hugging Face</a> •
-    <a href="https://x.com">X (Twitter)</a> •
-    <a href="https://linkedin.com">LinkedIn</a>
-  </p>
-</div>
+**Author:** [Muhammadali Rasuljanov](https://x.com) (HappyLite AI)  
+**Companion Model:** HL-Code-400M  
+**Links:** [Hugging Face](https://huggingface.co) • [Kaggle](https://kaggle.com) • [X (Twitter)](https://x.com)
